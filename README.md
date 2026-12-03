@@ -1,4 +1,4 @@
-# 万象服务端（Wanxiang Server）
+# 万象智控服务端（Wanxiang Server）
 
 Go 实现的 Android 真机云控与自动化管理平台，单 SQLite 存储，纯原生 HTML/CSS/JS 管理后台（无 Node 构建依赖），内置 `tools/adb` 与 `tools/scrcpy-server` 开箱即用。
 
