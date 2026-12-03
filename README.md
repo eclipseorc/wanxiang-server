@@ -2,7 +2,7 @@
 
 Go 实现的 Android 真机云控与自动化管理平台，单 SQLite 存储，纯原生 HTML/CSS/JS 管理后台（无 Node 构建依赖），内置 `tools/adb` 与 `tools/scrcpy-server` 开箱即用。
 
-万象智控安卓客户端引用了Genymobile的scrcpy项目，在此非常感谢!
+万象智控服务端引用了[Genymobile](https://github.com/Genymobile)的[scrcpy](https://github.com/Genymobile/scrcpy)项目，在此非常感谢!
 
 ## 核心能力
 
